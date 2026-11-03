@@ -1,0 +1,22 @@
+# Downloaded checkpoints and generated training artifacts.
+lapa_checkpoints/
+conla_ckpt/
+LWM-Chat-1M-Jax/
+outputs/
+wandb/
+laq/results*/
+data/something/
+
+# Local settings and caches may contain machine-specific paths.
+__pycache__/
+*.py[cod]
+/.vscode/
+.env
+.env.*
+!.env.example
+*.log
+
+# Include dataset annotations and frames.
+!/data/labels/*.json
+!/data/labels/*.jsonl
+!/data/something_somethingV2/
